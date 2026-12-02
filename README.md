@@ -27,8 +27,8 @@ This project will use this 100k diabetes dataset to analyze any possible trends 
 - hypertension: Binary indicator (0 or 1)
 - heart_disease: Binary indicator (0 or 1)
 - smoking_history: The individual's smoking history (never/current/former)
-- bmi: Body mass indes of the individual
-- hbA1c_lev: The HbA11c (a measure of blood sugar levels over time)
+- bmi: Body mass index of the individual
+- hbA1c_level: The HbA1c (a measure of blood sugar levels over time)
 - blood_glucose_level: The blood glucose level in mg/dL
 - diabetes: Binary indicator (0 or 1)
 
@@ -36,8 +36,8 @@ This project will use this 100k diabetes dataset to analyze any possible trends 
 - Rows: 64k
 - Columns: 18
 - Missing Data: Some rows are missing smoking history
-- Data types: 13 numeric, 3 object
-- Duplicates: 14 duplicates
+- Data types: 13 numeric, 5 object
+- Duplicates: 2 duplicates
 - Outliers:
 - Some outliers in BMI, hbA1c level, blood glucose level.
 
@@ -348,7 +348,7 @@ Added a race and diabetes label columns, race so there is only one column for th
 </table>
 </div>
 
-Some of the categorical variables all of the numerical variables are statistically significant, but the effect size of the categorical variables are weak, while the numerical variables has a meaningful difference between means.
+Some of the categorical variables and all of the numerical variables are statistically significant, but the effect size of the categorical variables are weak, while the numerical variables have a meaningful difference between means.
 
 # Step 3: Static Visuals
 
@@ -362,7 +362,7 @@ Histograms were used to analyze the numerical variables as it was easiest way to
 
 ## Accessibility Check
 
-All graphs are consistent with the coloring and also use the colorblind palette provided by Seaborn, and have clear and explicit labels on the axises.
+All graphs are consistent with the coloring and also use the colorblind palette provided by Seaborn, and have clear and explicit labels on the axes.
 
 ## Bias Critique
 
